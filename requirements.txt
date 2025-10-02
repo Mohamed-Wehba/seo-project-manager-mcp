@@ -1,0 +1,22 @@
+# MCP Core
+mcp>=1.0.0
+
+# Async HTTP requests
+aiohttp>=3.9.0
+
+# Web scraping and parsing
+beautifulsoup4>=4.12.0
+lxml>=5.1.0
+
+# HTML parsing (alternative parser for BeautifulSoup)
+html5lib>=1.1
+
+# Utilities
+python-dateutil>=2.8.0
+
+# Logging (usually built-in, but just in case)
+coloredlogs>=15.0.1
+
+# Optional but recommended for better performance
+aiodns>=3.1.0
+cchardet>=2.1.7
